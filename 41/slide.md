@@ -306,10 +306,22 @@ flutter config --no-enable-lldb-debugging
 - 空專案每個 test file 就寫入 **約 96 MB**
 - 回報者的專案：842 個 test file，跑一次 **約 285 GB**
 - 多個 AI agent 狂跑測試，**22 天寫了 58.5 TB**
-- 12/16 master 已把「複製」改成「搬移」，**少寫一份**
+- 12/16 master 改成「搬移」**少寫一份**，3.50.4 與 3.52 beta **都還沒有**
 - 等不及：把 `TMPDIR` 指到 **RAM disk**
 
 - 來源：[#197919](https://github.com/flutter/flutter/issues/197919)｜[PR #196247](https://github.com/flutter/flutter/pull/196247)
+
+---
+
+# 個人經驗：我的 SSD
+
+> Mac Studio 1 TB，當某個 Flutter 專案的 CI 機，3 個 runner
+
+- 兩個月 **4,800+ 次 CI**，平均每天約 78 次
+  - 最近一週，`flutter test` 的 job 約 **700 次**
+- 整台機器寫入 **398 TB**，耐用度用掉 **14% → 31%**
+- CI 的 `TMPDIR` 改到 **RAM disk**：每天 **8.7 → 2.5 TB**
+- 下一步：**本機 AI agent** 跑的測試還寫在 SSD
 
 ---
 
