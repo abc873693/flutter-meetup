@@ -178,7 +178,7 @@ section.divider h2 { color: #ffffff; opacity: 0.92; }
 - Hotfix 連發，請上 **3.50.4**
 - **`flutter test` 正在磨損你的 SSD**
 - **Android 17 QPR2** 進 AOSP
-- 有人把 Flutter 跑在 **Apple Watch、VR、電子書閱讀器**
+- 有趣的東西：**Apple Watch、VR、3D 小鎮**
 
 ---
 
@@ -405,13 +405,117 @@ flutter config --no-enable-lldb-debugging
 
 ---
 
+# LanternTown
+
+![bg right:45% contain](./images/lantern-town.webp)
+
+> 12/16，`flutter_scene` 作者 bdero 移植
+
+- 原版是 **three.js**，模型與材質都由程式碼產生
+- 用 WASD 在小鎮裡散步，支援 **macOS 與 web**
+- 只用 `flutter_scene` 的**公開 API**
+- 需要 Flutter **3.50** 以上
+
+- 來源：[lantern_town](https://github.com/bdero/lantern_town)｜[原版線上玩](https://zalo.github.io/LanternTown/)
+
+---
+
+# After Dark
+
+![bg right:45% contain](./images/after-dark.webp)
+
+- 約 **4 分鐘**的即時運鏡，全程 `flutter_scene`
+- 中階 Android 手機就能跑，**瀏覽器也能看**
+- AI 生初版 2 天、補細節 1 天
+- 最後由 `flutter_scene` 作者調校**鏡頭與效能**
+- 心得：**看不到的東西就不要更新**
+
+- 來源：[Primio blog](https://primio.dev/blog/how-we-built-after-dark-cinematic-3d-flutter/)
+
+---
+
+# FlutterKaigi 3D 遊戲
+
+![bg right:45% contain](./images/flutterkaigi-game.webp)
+
+> 日本開發者 **K9i** 為 Yumemi 攤位製作
+
+- 「ゆめみ採用試験」：站在赤坂高空的鋼骨上
+- **傾斜手機**移動，接住掉下來的東西
+- **80 分以上錄取**
+- 畫面 `flutter_scene`、邏輯 Dart、UI Flutter
+
+- 來源：[GitHub](https://github.com/K9i-0/flutterkaigi2026)｜[預告片](https://www.youtube.com/watch?v=sv6l7ZY-i70)
+
+---
+
+# multi_device_preview
+
+![bg right:45% contain](./images/multi-device-preview.webp)
+
+> 同樣是 K9i 的作品
+
+- 一個 macOS 視窗，**同時跑多種裝置尺寸**
+- 點一台，**其他台同步操作**
+- 內建 **iPhone Duo** 開合兩種狀態
+- 可輸出 **App Store 截圖**尺寸
+
+```bash
+flutter pub add dev:multi_device_preview
+```
+
+- 來源：[pub.dev](https://pub.dev/packages/multi_device_preview)
+
+---
+
+# Sozoro
+
+![bg right:45% contain](./images/sozoro.webp)
+
+> K9i 用 Flutter 做的，原名 **CC Pocket**
+
+- 手機遙控電腦上的 **Codex、Claude、Antigravity**
+- 一鍵核准指令、看 **git diff**
+- 每個 worker 各自一個 **git worktree**
+- 自架、免費、MIT，**1.1k stars**
+
+- 來源：[GitHub](https://github.com/K9i-0/sozoro)
+
+---
+
+# OpenRemote
+
+![bg right:45% contain](./images/open-remote.webp)
+
+- 遠端桌面，桌面、手機、web **全平台**
+- 區網直連**免帳號**，也可以自架
+- 12/1 建立 repo，不到一個月 **1.4k stars**
+- Flutter + Go，GPL-3.0
+
+- 來源：[GitHub](https://github.com/pepedd864/open-remote)
+
+---
+
+# mobile-thennow
+
+![bg right:40% contain](./images/mobile-thennow.webp)
+
+- 自動找出 PR **動到哪些畫面**
+- 錄下**改前、改後影片**，貼成一則留言
+- 支援 Flutter、Android、iOS、React Native
+- 本機或 **GitHub Actions** 都能跑
+
+- 來源：[GitHub](https://github.com/msr2604/mobile-thennow)
+
+---
+
 # 更多有趣專案
 
 - **PocketBook 舊電子書閱讀器**原生跑 Flutter [Reddit](https://www.reddit.com/r/FlutterDev/comments/1ys2ylb/just_flutter_running_natively_on_an_old/)
-- **After Dark**：4 分鐘即時 3D 動畫，瀏覽器就能看 [幕後](https://primio.dev/blog/how-we-built-after-dark-cinematic-3d-flutter/)
 - **flutter-tvos**：Apple TV，已跟上 **3.50.4** [官網](https://fluttertv.dev/)
-- **OpenRemote**：開源遠端桌面，不到一個月 **1.4k stars** [GitHub](https://github.com/pepedd864/open-remote)
-- **mobile-thennow**：PR 自動附上畫面**前後對照影片** [GitHub](https://github.com/msr2604/mobile-thennow)
+- **markdown_kit**：為 AI 聊天串流設計的 Markdown [線上 demo](https://k9i-0.github.io/markdown_kit/)
+- **lantern_spirit**：住在 app header 裡的 3D 小精靈 [線上玩](https://bdero.me/lantern_spirit/)
+- **dartdoom**：DOOM 移植到 Dart，用 Flutter GPU 繪製 [GitHub](https://github.com/bdero/dartdoom)
 
 ---
 
